@@ -181,7 +181,7 @@
       "Also parents of Letitia Kellett Soden",
       "The book describes the family as linen traders"
     ],
-    "story": "Mary and Charles stand at another joining of Kellett connections. Their daughters Fanny and Letitia lead to the Mortimer and Soden families. Fanny carries the shared thread onward to the voyage to Queensland.",
+    "story": "Mary and Charles stand at another joining of Kellett connections. Their daughters Fanny and Letitia lead to the Mortimer and Soden families, whose paths will cross in Ireland before the later Queensland threads converge.",
     "source": "Book pp. 3–5, 8–9, 15, 41; Family-tree transcription supplied, 10 November 2026",
     "image": null,
     "caption": "",
@@ -205,13 +205,13 @@
       "Raised five children in Mullagh",
       "The book describes famine hardship and linen work",
       "Emigrated on Cairngorm in 1863",
-      "Parents of Mary Frances and Letitia Mortimer"
+      "Daughters Letitia and Mary Frances begin the two threads below"
     ],
-    "story": "Their shared story spans an Irish home, family losses, famine and a voyage to Queensland. Fanny and William travelled with their daughter Mary Frances and her husband Robert Dawson Soden. The voyage is the stopping point for this part of the family story.",
+    "story": "Their shared story spans an Irish home, family losses, famine and a voyage to Queensland. In 2025 Robin and Peter discovered that both descended from Fanny and William. The supplied tree makes the couple their shared third-great-grandparents.",
     "source": "Book pp. 2, 4–12, 27–33, 41–46; Family-tree transcription supplied, 10 November 2026",
-    "image": null,
-    "caption": "",
-    "note": "Book conflict: Fanny’s birthplace is Cornashesk, Virginia, County Cavan on p. 4, but Lurgan, County Cavan on p. 46. Neither version is silently corrected. Voyage-date conflicts are shown on the final card.",
+    "image": "p33-ship.jpg",
+    "caption": "Ship illustration in William’s chapter, p. 33; not a verified identification of Cairngorm.",
+    "note": "Book conflicts: arrival is 2 July 1863 on pp. 4/43, but 29 September on p. 46. Departure is February on p. 4, versus March embarkation/sailing on p. 42. Fanny’s birthplace is Cornashesk on p. 4, Lurgan on p. 46. Neither version is silently corrected.",
     "pending": false
   },
   {
@@ -235,5 +235,270 @@
     "story": "Mary Frances and Letitia are the two daughters whose lines lead to Peter and Robin. Their Australian stories continue later.",
     "source": "Book pp. 4, 33, 42–43, 46; supplied family-tree transcription",
     "note": "Arrival: 2 July 1863 (pp. 4, 43) versus 29 September 1863 (p. 46). Departure: February 1863 (p. 4) versus boarding 22 March and sailing 28 March (p. 42). The book calls it a 92-day voyage; its dates are not reconciled here. Letitia’s ship and arrival date are not established: she is not placed aboard Cairngorm in this app."
+  },
+  {
+    "id": "letitia",
+    "g": 10,
+    "t": "robin",
+    "name": "Letitia Mortimer + Alexander Martin Snr",
+    "dates": "Letitia: 1844–1901 · Alexander: 1840–1894",
+    "place": "Mullagh / Cavan · Rathfriland → Brisbane → Barolin",
+    "icons": [
+      "ship",
+      "church",
+      "farm"
+    ],
+    "facts": [
+      "Letitia is Fanny and William’s daughter",
+      "Alexander arrived on Duke of Newcastle in 1862",
+      "Married 27 September 1866, St John’s, Brisbane",
+      "Worked land at Barolin near Bundaberg",
+      "The book describes nine children over seventeen years"
+    ],
+    "story": "Letitia’s branch takes the thread into the Martin family. The book places the couple on Queensland’s sugar-growing land; the supplied family tree identifies their daughter Margaret as the next ancestor on Robin’s line. Letitia Mortimer is not her namesake aunt, Letitia Kellett Soden.",
+    "source": "Book pp. 4, 9, 46; Family-tree transcription supplied, 10 November 2026",
+    "image": null,
+    "caption": "",
+    "note": "Lifespans follow the supplied tree. The book’s accounts of when Letitia followed the migrants differ; no precise arrival date is assigned here.",
+    "pending": false
+  },
+  {
+    "id": "tanner",
+    "g": 11,
+    "t": "robin",
+    "name": "Margaret Martin + Frederick Thomas Tanner",
+    "dates": "Margaret: 1869–1939 · Frederick: 1861–1935",
+    "place": "Places not supplied",
+    "icons": [
+      "tree",
+      "heart"
+    ],
+    "facts": [
+      "Direct thread: Robin’s",
+      "Previous generation: Letitia Mortimer and Alexander Martin",
+      "Next generation: Olive Maud Tanner"
+    ],
+    "story": "The supplied family tree places this couple between Letitia Mortimer and Alexander Martin and Olive Maud Tanner. Names, dates and family relationships are recorded; an individual life story has not yet been supplied.",
+    "source": "Family-tree transcription supplied, 10 November 2026",
+    "image": null,
+    "caption": "",
+    "note": "",
+    "pending": true
+  },
+  {
+    "id": "gahan",
+    "g": 12,
+    "t": "robin",
+    "name": "Olive Maud Tanner + Lawrence Gahan",
+    "dates": "Olive: 1904–1968 · Lawrence: 1896–1972",
+    "place": "Places not supplied",
+    "icons": [
+      "tree",
+      "heart"
+    ],
+    "facts": [
+      "Direct thread: Robin’s",
+      "Previous generation: Margaret Martin and Frederick Tanner",
+      "Next generation: Adele Gahan"
+    ],
+    "story": "The supplied family tree places this couple between Margaret Martin and Frederick Tanner and Adele Gahan. Names, dates and family relationships are recorded; an individual life story has not yet been supplied.",
+    "source": "Family-tree transcription supplied, 10 November 2026",
+    "image": null,
+    "caption": "",
+    "note": "",
+    "pending": true
+  },
+  {
+    "id": "truasheim",
+    "g": 13,
+    "t": "robin",
+    "name": "Adele Gahan + Bob Truasheim",
+    "dates": "Adele: 1930–2019 · Bob (Robin Harold): 1928–1979",
+    "place": "Places not supplied",
+    "icons": [
+      "tree",
+      "heart"
+    ],
+    "facts": [
+      "Direct thread: Robin’s",
+      "Previous generation: Olive Maud Tanner and Lawrence Gahan",
+      "Next generation: Robin Janet Truasheim"
+    ],
+    "story": "The supplied family tree places this couple between Olive Maud Tanner and Lawrence Gahan and Robin Janet Truasheim. Names, dates and family relationships are recorded; an individual life story has not yet been supplied.",
+    "source": "Family-tree transcription supplied, 10 November 2026",
+    "image": null,
+    "caption": "",
+    "note": "",
+    "pending": true
+  },
+  {
+    "id": "robin",
+    "g": 14,
+    "t": "robin",
+    "name": "Robin Janet Truasheim",
+    "dates": "Birth details intentionally omitted",
+    "place": "Wedding: South Brisbane",
+    "icons": [
+      "tree",
+      "heart",
+      "church"
+    ],
+    "facts": [
+      "Daughter of Adele Gahan and Bob Truasheim",
+      "Descends through Letitia Mortimer’s branch",
+      "Married Peter McKean on 25 January 1975"
+    ],
+    "story": "Robin’s thread reaches the wedding through the Martin, Tanner, Gahan and Truasheim generations. Her own birth details are not displayed, and this app does not include the couple’s children.",
+    "source": "Family-tree transcription supplied, 10 November 2026; Book p. 2",
+    "image": null,
+    "caption": "",
+    "note": "",
+    "pending": true
+  },
+  {
+    "id": "mary-frances",
+    "g": 10,
+    "t": "peter",
+    "name": "Mary Frances Mortimer + Robert Dawson Soden",
+    "dates": "Mary Frances: 1841–1911 · Robert: 1837–1905",
+    "place": "Lislin, Mullagh → Balbriggan → Pine Mountain / Mt Beppo",
+    "icons": [
+      "church",
+      "ship",
+      "farm"
+    ],
+    "facts": [
+      "Mary Frances was born 29 December 1841",
+      "Married Robert in Balbriggan in 1862",
+      "Kate was born aboard Cairngorm on 6 April 1863",
+      "Farmed near Ipswich, later at Mt Beppo",
+      "Robert’s mother was Fanny’s sister Letitia Kellett"
+    ],
+    "story": "A wedding in Ireland joined these Kellett cousins before their voyage to Australia. With newborn Kate, Mary Frances and Robert established their Queensland family. Kate’s Boneham line carries Peter’s thread forward.",
+    "source": "Book pp. 4, 8–9, 41–43; Family-tree transcription supplied, 10 November 2026",
+    "image": "p43-family.jpg",
+    "caption": "Family photograph reproduced with Mary Frances’s story, p. 43; individual sitters are not identified here.",
+    "note": "Book conflicts: p. 4 says ten children; p. 43 says eleven but also “five boys and five girls”. Arrival dates conflict as noted on the shared Mortimer card. The supplied relationships identify Mary Frances and Robert as first cousins; this is family/book evidence, not independent verification.",
+    "pending": false
+  },
+  {
+    "id": "kate",
+    "g": 11,
+    "t": "peter",
+    "name": "Catherine “Kate” Soden + William Boneham",
+    "dates": "Kate: 1863–1931 · William: 1861–1942",
+    "place": "Born at sea aboard Cairngorm · Somerset (Kate’s death)",
+    "icons": [
+      "ship",
+      "church",
+      "tree"
+    ],
+    "facts": [
+      "Born 6 April 1863 aboard Cairngorm",
+      "Eldest child of Mary Frances and Robert",
+      "Married William Boneham in 1887",
+      "The book lists twelve children",
+      "Their daughter Elizabeth continues Peter’s thread"
+    ],
+    "story": "Kate’s life begins at sea in the family story. Her marriage introduces the Boneham name; the supplied tree confirms Elizabeth as the daughter whose line leads through Cruickshank to McKean.",
+    "source": "Book pp. 4, 41–43; Family-tree transcription supplied, 10 November 2026",
+    "image": null,
+    "caption": "",
+    "note": "Tree versus book (William’s mother): supplied Rachel Bolter, 1829–1869; the book chart was read as Rachel Boulter, 1832–1909. The supplied spelling and dates govern; the chart reading is uncertain.",
+    "pending": false
+  },
+  {
+    "id": "cruickshank",
+    "g": 12,
+    "t": "peter",
+    "name": "Elizabeth Boneham + Alexander Cruickshank",
+    "dates": "Elizabeth: born 1900; death unknown · Alexander: 1889–1931",
+    "place": "Places not supplied",
+    "icons": [
+      "tree",
+      "heart"
+    ],
+    "facts": [
+      "Direct thread: Peter’s",
+      "Previous generation: Catherine “Kate” Soden and William Boneham",
+      "Next generation: Kathleen Isobel Cruickshank"
+    ],
+    "story": "The supplied family tree places this couple between Catherine “Kate” Soden and William Boneham and Kathleen Isobel Cruickshank. Names, dates and family relationships are recorded; an individual life story has not yet been supplied.",
+    "source": "Family-tree transcription supplied, 10 November 2026",
+    "image": null,
+    "caption": "",
+    "note": "",
+    "pending": true
+  },
+  {
+    "id": "mckean",
+    "g": 13,
+    "t": "peter",
+    "name": "Kathleen Isobel Cruickshank + Ray McKean",
+    "dates": "Kathleen: 1926–2018 · Ray: 1926–2017",
+    "place": "Places not supplied",
+    "icons": [
+      "tree",
+      "heart"
+    ],
+    "facts": [
+      "Direct thread: Peter’s",
+      "Previous generation: Elizabeth Boneham and Alexander Cruickshank",
+      "Next generation: Peter William McKean"
+    ],
+    "story": "The supplied family tree places this couple between Elizabeth Boneham and Alexander Cruickshank and Peter William McKean. Names, dates and family relationships are recorded; an individual life story has not yet been supplied.",
+    "source": "Family-tree transcription supplied, 10 November 2026",
+    "image": null,
+    "caption": "",
+    "note": "",
+    "pending": true
+  },
+  {
+    "id": "peter",
+    "g": 14,
+    "t": "peter",
+    "name": "Peter William McKean",
+    "dates": "Birth details intentionally omitted",
+    "place": "Wedding: South Brisbane",
+    "icons": [
+      "tree",
+      "heart",
+      "church"
+    ],
+    "facts": [
+      "Son of Kathleen Isobel Cruickshank and Ray McKean",
+      "Descends through Mary Frances Mortimer’s branch",
+      "Married Robin Truasheim on 25 January 1975"
+    ],
+    "story": "Peter’s thread reaches the wedding through the Soden, Boneham, Cruickshank and McKean generations. The supplied tree resolves the book’s earlier, incomplete “Cruickshank McKean” label without adding an invented generation.",
+    "source": "Family-tree transcription supplied, 10 November 2026; Book pp. 2, 41",
+    "image": null,
+    "caption": "",
+    "note": "",
+    "pending": true
+  },
+  {
+    "id": "wedding",
+    "g": 14,
+    "t": "wedding",
+    "name": "Robin Truasheim + Peter McKean",
+    "dates": "25 January 1975",
+    "place": "St Andrew’s Anglican Church, South Brisbane",
+    "icons": [
+      "church",
+      "heart",
+      "tree"
+    ],
+    "facts": [
+      "Two family threads converge in marriage",
+      "Both descend from Fanny Kellett and William Mortimer",
+      "Shared descent was discovered in 2025"
+    ],
+    "story": "At their wedding, two branches of the same family came together without the couple yet knowing the connection. Fifty years later, the discovery of their shared Mortimer–Kellett ancestry gave the day a new place in The Story of Us.",
+    "source": "Book p. 2 (also p. 47); wedding date confirmed by the family",
+    "image": "p02-wedding.jpg",
+    "caption": "Robin Truasheim and Peter McKean’s wedding photograph, reproduced from p. 2.",
+    "note": "",
+    "pending": false
   }
 ]

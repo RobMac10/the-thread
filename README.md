@@ -1,9 +1,9 @@
-# The Thread — voyage chapter
+# The Thread
 
-Local review draft. Open index.html; all fonts and images are local. Nothing published.
+A book-based family infographic from Sir Oliver Cromwell to the 1975 wedding of Robin Truasheim and Peter McKean. Nine shared generations lead to the Cairngorm voyage of 1863. The thread then divides into two Australian branches and meets again at the wedding.
 
-Nine ancestor cards (G1–G9) and a final Arrival by ship infographic end in Queensland, 1863. Later Australian generations are not rendered. Letitia is not placed aboard Cairngorm: the book says she soon followed. Conflicting arrival/departure dates and Fanny’s birthplace remain labelled.
+Based on Robin Truasheim’s *The Story of Us — Untangling the Threads* (2025) and the supplied family tree. Conflicts stay visible. No outside genealogy has been added. Birth details for living people and the couple’s children are not shown.
 
-The complete earlier page is preserved in archive-full-draft.html, with original cards and styles saved in assets/cards-full-draft.json and assets/style-full-draft.css. Original images and source notes are retained so it can be restored.
+Letitia is not placed aboard Cairngorm: the book says she soon followed. Conflicting arrival and departure dates, and Fanny’s birthplace, remain labelled.
 
-Source: Robin Truasheim, The Story of Us — Untangling the Threads (2025), and supplied authoritative family-tree transcription. No outside genealogy.
+Open https://robmac10.github.io/the-thread/
